@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+    --font-roboto: "Roboto Slab";
+}
+
+.Body {
+    @apply flex flex-col h-screen font-roboto;
+}
+.Main {
+    @apply grow overflow-y-auto h-screen mb-5;
+}
+
+/* Header */
+.Header {
+    @apply p-3 md:p-5;
+}
+
+.HeaderContainer {
+    @apply md:flex md:justify-between md:items-center md:container mx-auto;
+}
+
+.Brand {
+    @apply md:text-4xl text-2xl hidden md:block font-bold hover:opacity-80 transition duration-200;
+}
+
+.Brand span {
+    @apply text-accent;
+}
+
+.SearchForm, .AddForm, .EditForm {
+    @apply flex gap-3 items-center;
+}
+
+.Input {
+    @apply input grow;
+}
+
+.SearchInput {
+    @apply input w-full md:max-w-fit md:inline grow md:grow-0;
+}
+
+.SubmitBtn {
+    @apply btn btn-accent;
+}
+
+/* Main */
+
+.Container {
+    @apply md:w-1/2 px-5 md:px-0 mx-auto flex flex-col gap-5 overflow-y-auto;
+}
+
+.TaskContainer {
+    @apply flex flex-col gap-3;
+}
+
+.Task {
+    @apply flex justify-between items-center px-5 py-3 rounded-lg bg-slate-700/20 shadow-lg;
+}
+
+.TaskEdit {
+    @apply px-5 py-3 rounded-lg bg-slate-700/20 shadow-lg;
+}
+
+.TaskCheck {
+    @apply checkbox;
+}
+
+.TaskTitle {
+    @apply text-lg hover:underline;
+}
+
+.TaskActions {
+    @apply flex items-center gap-5;
+}
+
+.EditBtn {
+    @apply btn btn-sm btn-warning;
+}
+
+.RecycleBtn {
+    @apply btn btn-sm btn-success;
+}
+
+.RedoBtn {
+    @apply btn btn-sm btn-info;
+}
+
+.DeleteBtn {
+    @apply btn btn-sm btn-error;
+}
+
+.AnyTask {
+    @apply flex flex-col gap-5 w-1/2 text-center mx-auto;
+}
+
+.AnyTitle {
+    @apply text-xl italic text-slate-500;
+}
+
+/* Footer */
+.Footer {
+    @apply dock dock-xl relative border-t-accent-content text-accent;
+}
+
+.active {
+    @apply dock-active;
+}
